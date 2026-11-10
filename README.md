@@ -81,3 +81,7 @@ Computer Science Undergraduate
 
 Focused on Backend Development, Algorithms, and Software Design
 
+
+## Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Daim_Ali-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/daimx1214/)
