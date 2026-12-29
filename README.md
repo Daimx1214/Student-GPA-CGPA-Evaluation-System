@@ -1,87 +1,73 @@
-# 📊 University GPA & CGPA Evaluator (C++)
+# Student GPA & CGPA Evaluation System (C++)
 
-A terminal-based academic evaluation system built in C++ that computes semester GPAs and an overall CGPA for a full degree program. The project emphasizes structured programming, data organization, and practical application of object-oriented principles.
+A console-based academic evaluation system written in C++, built as a university Object-Oriented Programming project. It takes subject marks semester by semester, calculates each semester's GPA using credit-hour weighting, and produces a final CGPA for the full 8-semester degree.
 
-## 🧠 Concept
+## Overview
 
-This program mimics how universities calculate student performance across multiple semesters. It collects subject-level marks, applies credit-based weighting, and produces GPA values for each semester. At the end, it aggregates all results to compute a final CGPA and performance category.
+The repository contains two versions of the program, both built on the same class design (`DegreeResult` for student/semester data and `Calculator` for the grading logic):
 
-The focus of this project is not just calculation, but organizing academic data logically and processing it step-by-step.
+| File | Description |
+|---|---|
+| `GPA and CGPA.cpp` | Semester-by-semester input loop that computes GPA per semester and the final CGPA after 8 semesters. |
+| `DegreeResult.cpp` | Alternate version that walks through each semester's details and prints the final CGPA. |
 
-## ⚙️ Capabilities
+## Features
 
-* Accepts academic input for all semesters in a degree timeline
-* Applies weighted calculations based on subject credit hours
-* Maintains GPA records internally for cumulative processing
-* Generates a complete academic summary at the end
-* Categorizes final performance using CGPA thresholds
-* Separates responsibilities using multiple classes
+- Enter subject marks and credit hours for all 8 semesters of a degree
+- Credit-hour weighted GPA calculation for each semester
+- Final CGPA aggregation across the whole degree
+- Separation of concerns: student data (`DegreeResult`) vs. calculation logic (`Calculator`)
+- Sequential console flow with a consolidated result summary at the end
 
-## 🧩 Technical Highlights
+## Tech Stack
 
-* **Language:** C++
-* **Key Areas Covered:**
+- **Language:** C++
+- **Concepts:** Classes and objects, encapsulation, arrays, function-based modular design, console I/O
+- **Compiler:** g++ (or any standard C++ compiler)
 
-  * Class-based architecture
-  * Data encapsulation
-  * Array-based storage
-  * Function overloading
-  * Input/output stream handling
+## How to Compile & Run
 
-## 🏗️ Implementation Approach
+```bash
+git clone https://github.com/Daimx1214/Student-GPA-CGPA-Evaluation-System.git
+cd Student-GPA-CGPA-Evaluation-System
 
-The system is divided into logical components:
-
-* One part handles student-related details
-* Another focuses purely on numerical processing and grading logic
-
-Each semester’s data is processed individually, stored, and then reused for final CGPA calculation. The program runs sequentially, ensuring all data is captured before producing results.
-
-## ▶️ Running the Project
-
-### Requirements
-
-* Any C++ compiler
-
-### Commands
-
-```bash id="run2"
-git clone https://github.com/your-username/gpa-evaluator.git
-cd gpa-evaluator
-
-g++ main.cpp -o evaluator
-./evaluator
+g++ "GPA and CGPA.cpp" -o gpa-evaluator
+./gpa-evaluator
 ```
 
-## 🖥️ User Flow
+The alternate version compiles the same way:
 
-The user inputs personal details followed by subject marks for each semester. The system calculates GPA instantly for each stage and finally presents a consolidated CGPA with performance evaluation.
+```bash
+g++ DegreeResult.cpp -o degree-result
+./degree-result
+```
 
-## 🔮 Future Scope
+On Windows, run `gpa-evaluator.exe` instead of `./gpa-evaluator`.
 
-* Add predictive analytics for future GPA targets
-* Introduce dynamic subject/credit configurations
-* Implement persistent storage using files or database
-* Extend into a GUI-based desktop application
-* Enable multi-student record handling
+## How It Works
 
-## 🎯 Skills Developed
+1. Enter the student's details.
+2. For each semester, enter subject marks and credit hours.
+3. The program calculates and displays that semester's GPA.
+4. After the 8th semester, it prints the final CGPA for the degree.
 
-* Designing structured multi-step programs
-* Managing and storing computed data efficiently
-* Translating academic grading systems into code
-* Building reusable and maintainable logic
-* Improving clarity in program flow and design
+## Learning Outcomes
 
-## 👨‍💻 Author
+- Translating a real university grading system into code
+- Designing a multi-step program with clear class responsibilities
+- Storing and reusing per-semester results for cumulative calculation
 
-**Daim Ali**
+## Possible Extensions
 
-Computer Science Undergraduate
+- Configurable number of semesters and subjects
+- Saving results to a file for record keeping
+- GPA target prediction ("what GPA do I need next semester?")
 
-Focused on Backend Development, Algorithms, and Software Design
+## Author
 
+**Daim Ali** — BS Computer Science student at MNS University of Agriculture, Multan, focused on .NET development, problem solving and software engineering.
 
-## Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Daim_Ali-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/daimx1214/)
+- Portfolio: https://daim-portfolio-wine.vercel.app
+- LinkedIn: https://www.linkedin.com/in/daimx1214
+- Fiverr: https://www.fiverr.com/daimx1214
+- Email: daimx1214@gmail.com
